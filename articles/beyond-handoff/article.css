@@ -1,0 +1,101 @@
+.article-detail main {
+  padding: 0 var(--page-gutter) 82px;
+}
+
+.article-masthead {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: clamp(44px, 7vw, 104px) 0 clamp(28px, 5vw, 55px);
+  border-bottom: 1px solid var(--line);
+}
+
+.article-kicker,
+.article-byline {
+  margin: 0;
+  color: var(--muted);
+  font: 400 0.8125rem/1.5 var(--font-display);
+}
+
+.article-masthead h1 {
+  max-width: 900px;
+  margin: 16px 0;
+  font-size: clamp(2.25rem, 6vw, 5.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+
+.article-deck {
+  max-width: 38em;
+  margin: 0 0 24px;
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.article-body {
+  max-width: 720px;
+  margin: clamp(28px, 5vw, 58px) auto 0;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.article-body h2 {
+  margin: 2em 0 .55em;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+.article-body p {
+  margin: 0 0 1.25em;
+}
+
+.article-body a {
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
+.article-body pre {
+  overflow: auto;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  font-size: .875rem;
+}
+
+.article-body pre code {
+  overflow-wrap: normal;
+}
+
+.article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9375rem;
+  line-height: 1.5;
+}
+
+.article-body th,
+.article-body td {
+  padding: .65rem .5rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.article-body figure {
+  margin: 2em 0;
+}
+
+.article-body img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.article-body figcaption {
+  margin-top: .6em;
+  color: var(--muted);
+  font-size: .875rem;
+}
